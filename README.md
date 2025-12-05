@@ -1,24 +1,57 @@
-# Rails library
+# Library Management System
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A Ruby on Rails study project that simulates a library management system. This project was created for learning purposes to explore Rails concepts, best practices, and web development patterns.
 
-Things you may want to cover:
+## About the Project
 
-* Ruby version
+This application represents a digital library where users can:
 
-* System dependencies
+- Browse and search for books
+- Manage book inventory
+- Handle user registrations and authentication
+- Track book loans and returns
+- Generate reports and statistics
 
-* Configuration
+## Technologies Used
 
-* Database creation
+- **Ruby on Rails** - Web application framework
+- **SQLite** - Database (development environment)
+- **Stimulus** - JavaScript framework for Rails
+- **Turbo** - SPA-like page acceleration
+- **Bootstrap** - CSS framework (if applicable)
 
-* Database initialization
+## Prerequisites
 
-* How to run the test suite
+Before running this application, make sure you have:
 
-* Services (job queues, cache servers, search engines, etc.)
+- Ruby (version specified in `.ruby-version` or `Gemfile`)
+- Rails gem
+- SQLite3
+- Node.js and npm/yarn
 
-* Deployment instructions
+## Setup Instructions
 
-* ...
+1. **Install dependencies**
+
+   ```bash
+   bundle install
+   npm install
+   ```
+
+2. **Database setup**
+
+   ```bash
+   rails db:create
+   rails db:migrate
+   rails db:seed
+   ```
+
+3. **Start the server**
+
+   ```bash
+   rails server
+   ```
+
+4. **Visit the application**
+
+   Open your browser and go to `http://localhost:3000`
